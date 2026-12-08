@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+   com.GetInfo.MacDesktopInfo.plist
+   MacDesktopInfo
+
+   Created by Hüseyin Usta on 6.03.2025.
+   Copyright © 2025 GetInfo. Licensed under MIT License.
+
+   LaunchAgent: /Library/LaunchAgents/com.GetInfo.MacDesktopInfo.plist
+-->
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.GetInfo.MacDesktopInfo</string>
+    <key>Program</key>
+    <string>/Library/Application Support/MacDesktopInfo/Mac Desktop Info.app/Contents/MacOS/MacDesktopInfo</string>
+    <key>AssociatedBundleIdentifiers</key>
+    <array>
+        <string>com.GetInfo.MacDesktopInfo</string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>ProcessType</key>
+    <string>Interactive</string>
+    <key>LimitLoadToSessionType</key>
+    <string>Aqua</string>
+</dict>
+</plist>

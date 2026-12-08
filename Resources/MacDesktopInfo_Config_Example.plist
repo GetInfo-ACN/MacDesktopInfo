@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>windowPosition</key>
+    <string>UpperLeft</string>
+    <key>windowBackground</key>
+    <true/>
+    <key>windowAppearance</key>
+    <string>Auto</string>
+    <key>customText</key>
+    <dict>
+        <key>showCustomText</key>
+        <true/>
+        <key>text</key>
+        <string>For IT support, contact helpdesk@example.com or call +1 555 0100.</string>
+        <key>position</key>
+        <string>Top</string>
+        <key>style</key>
+        <string>Regular</string>
+    </dict>
+    <key>userInformation</key>
+    <dict>
+        <key>showUserSectionTitle</key>
+        <true/>
+        <key>showCurrentUser</key>
+        <true/>
+        <key>showComputerName</key>
+        <true/>
+        <key>showHostName</key>
+        <true/>
+    </dict>
+    <key>computerInformation</key>
+    <dict>
+        <key>showComputerSectionTitle</key>
+        <true/>
+        <key>showChip</key>
+        <true/>
+        <key>showMemory</key>
+        <true/>
+        <key>showMacOS</key>
+        <true/>
+        <key>showSerialNumber</key>
+        <true/>
+        <key>showLastReboot</key>
+        <true/>
+        <key>showStorageAvailable</key>
+        <true/>
+        <key>showStorageUsed</key>
+        <true/>
+    </dict>
+    <key>networkInformation</key>
+    <dict>
+        <key>showNetworkSectionTitle</key>
+        <true/>
+        <key>showPrivateIP</key>
+        <true/>
+        <key>showVPNIP</key>
+        <true/>
+        <key>showPublicIP</key>
+        <true/>
+        <key>showSubnetMask</key>
+        <true/>
+        <key>showRouter</key>
+        <true/>
+        <key>showDNSServer</key>
+        <true/>
+        <key>showMACAddress</key>
+        <true/>
+    </dict>
+</dict>
+</plist>

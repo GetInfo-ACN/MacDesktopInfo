@@ -1,0 +1,322 @@
+{
+  "title": "MacDesktopInfo Settings (com.GetInfo.MacDesktopInfo)",
+  "description": "Configuration schema for desktop information display settings",
+  "options": {
+    "remove_empty_properties": true
+  },
+  "properties": {
+    "windowPosition": {
+      "title": "Window Position",
+      "description": "Set the position of the information window on the desktop",
+      "type": "string",
+      "default": "LowerLeft",
+      "options": {
+        "enum_titles": [
+          "Lower Left",
+          "Upper Left",
+          "Lower Right",
+          "Upper Right"
+        ],
+        "infoText": "Key name: windowPosition"
+      },
+      "enum": ["LowerLeft", "UpperLeft", "LowerRight", "UpperRight"]
+    },
+    "windowBackground": {
+      "title": "Window Background",
+      "description": "Show a glass background behind the information, like macOS desktop widgets. When hidden, only the text is shown on the wallpaper",
+      "type": "boolean",
+      "default": true,
+      "options": {
+        "enum_titles": [
+          "Show",
+          "Hide"
+        ],
+        "infoText": "Key name: windowBackground"
+      }
+    },
+    "windowAppearance": {
+      "title": "Appearance",
+      "description": "Auto follows the system Appearance (Light/Dark). Light: light glass with dark text. Dark: dark glass with white text. When the background is hidden, only sets the text color (dark or white)",
+      "type": "string",
+      "default": "Auto",
+      "options": {
+        "enum_titles": [
+          "Auto (System)",
+          "Dark",
+          "Light"
+        ],
+        "infoText": "Key name: windowAppearance"
+      },
+      "enum": ["Auto", "Dark", "Light"]
+    },
+    "customText": {
+      "title": "Custom Message",
+      "description": "Configure a custom text message to display above or below the information",
+      "type": "object",
+      "properties": {
+        "showCustomText": {
+          "title": "Show Custom Message",
+          "description": "Enable or disable custom message display",
+          "type": "boolean",
+          "default": false,
+          "options": {
+            "enum_titles": ["Show", "Hide"],
+            "infoText": "Key name: customText.showCustomText"
+          }
+        },
+        "text": {
+          "title": "Message Text",
+          "description": "The custom message to display",
+          "type": "string",
+          "default": "",
+          "options": {
+            "infoText": "Key name: customText.text"
+          }
+        },
+        "position": {
+          "title": "Message Position",
+          "description": "Where to display the custom message",
+          "type": "string",
+          "default": "Top",
+          "options": {
+            "enum_titles": ["Top of Window", "Bottom of Window"],
+            "infoText": "Key name: customText.position"
+          },
+          "enum": ["Top", "Bottom"]
+        },
+        "style": {
+          "title": "Text Style",
+          "description": "Style of the custom message text",
+          "type": "string",
+          "default": "Regular",
+          "options": {
+            "enum_titles": ["Regular", "Bold"],
+            "infoText": "Key name: customText.style"
+          },
+          "enum": ["Regular", "Bold"]
+        }
+      }
+    },
+    "userInformation": {
+      "title": "User Information",
+      "description": "Configure user information display settings",
+      "type": "object",
+      "properties": {
+        "showUserSectionTitle": {
+          "title": "Show 'User Information' Header",
+          "description": "Show or hide the 'User Information' section header",
+          "type": "boolean",
+          "default": true,
+          "options": {
+            "enum_titles": ["Show Header", "Hide Header"],
+            "infoText": "Key name: userInformation.showUserSectionTitle"
+          }
+        },
+        "showCurrentUser": {
+          "title": "Show Current User",
+          "description": "Display current user information",
+          "type": "boolean",
+          "default": true,
+          "options": {
+            "enum_titles": ["Show", "Hide"],
+            "infoText": "Key name: userInformation.showCurrentUser"
+          }
+        },
+        "showComputerName": {
+          "title": "Show Computer Name",
+          "description": "Display computer name information",
+          "type": "boolean",
+          "default": true,
+          "options": {
+            "enum_titles": ["Show", "Hide"],
+            "infoText": "Key name: userInformation.showComputerName"
+          }
+        },
+        "showHostName": {
+          "title": "Show Host Name",
+          "description": "Display host name information",
+          "type": "boolean",
+          "default": true,
+          "options": {
+            "enum_titles": ["Show", "Hide"],
+            "infoText": "Key name: userInformation.showHostName"
+          }
+        }
+      }
+    },
+    "computerInformation": {
+      "title": "Computer Information",
+      "description": "Configure computer information display settings",
+      "type": "object",
+      "properties": {
+        "showComputerSectionTitle": {
+          "title": "Show 'Computer Information' Header",
+          "description": "Show or hide the 'Computer Information' section header",
+          "type": "boolean",
+          "default": true,
+          "options": {
+            "enum_titles": ["Show Header", "Hide Header"],
+            "infoText": "Key name: computerInformation.showComputerSectionTitle"
+          }
+        },
+        "showChip": {
+          "title": "Show Chip",
+          "description": "Display chip information",
+          "type": "boolean",
+          "default": true,
+          "options": {
+            "enum_titles": ["Show", "Hide"],
+            "infoText": "Key name: computerInformation.showChip"
+          }
+        },
+        "showMemory": {
+          "title": "Show Memory",
+          "description": "Display memory information",
+          "type": "boolean",
+          "default": true,
+          "options": {
+            "enum_titles": ["Show", "Hide"],
+            "infoText": "Key name: computerInformation.showMemory"
+          }
+        },
+        "showMacOS": {
+          "title": "Show macOS",
+          "description": "Display macOS version information",
+          "type": "boolean",
+          "default": true,
+          "options": {
+            "enum_titles": ["Show", "Hide"],
+            "infoText": "Key name: computerInformation.showMacOS"
+          }
+        },
+        "showSerialNumber": {
+          "title": "Show Serial Number",
+          "description": "Display serial number information",
+          "type": "boolean",
+          "default": true,
+          "options": {
+            "enum_titles": ["Show", "Hide"],
+            "infoText": "Key name: computerInformation.showSerialNumber"
+          }
+        },
+        "showLastReboot": {
+          "title": "Show Last Reboot",
+          "description": "Display last reboot information",
+          "type": "boolean",
+          "default": true,
+          "options": {
+            "enum_titles": ["Show", "Hide"],
+            "infoText": "Key name: computerInformation.showLastReboot"
+          }
+        },
+        "showStorageAvailable": {
+          "title": "Show Storage Available",
+          "description": "Display available storage information",
+          "type": "boolean",
+          "default": true,
+          "options": {
+            "enum_titles": ["Show", "Hide"],
+            "infoText": "Key name: computerInformation.showStorageAvailable"
+          }
+        },
+        "showStorageUsed": {
+          "title": "Show Storage Used",
+          "description": "Display used storage information",
+          "type": "boolean",
+          "default": true,
+          "options": {
+            "enum_titles": ["Show", "Hide"],
+            "infoText": "Key name: computerInformation.showStorageUsed"
+          }
+        }
+      }
+    },
+    "networkInformation": {
+      "title": "Network Information",
+      "description": "Configure network information display settings",
+      "type": "object",
+      "properties": {
+        "showNetworkSectionTitle": {
+          "title": "Show 'Network Information' Header",
+          "description": "Show or hide the 'Network Information' section header",
+          "type": "boolean",
+          "default": true,
+          "options": {
+            "enum_titles": ["Show Header", "Hide Header"],
+            "infoText": "Key name: networkInformation.showNetworkSectionTitle"
+          }
+        },
+        "showPrivateIP": {
+          "title": "Show Private IP",
+          "description": "Display private IP address of the physical interface (Wi-Fi / Ethernet)",
+          "type": "boolean",
+          "default": true,
+          "options": {
+            "enum_titles": ["Show", "Hide"],
+            "infoText": "Key name: networkInformation.showPrivateIP"
+          }
+        },
+        "showVPNIP": {
+          "title": "Show VPN IP",
+          "description": "Display VPN tunnel IP address (only shown while a VPN connection is active)",
+          "type": "boolean",
+          "default": true,
+          "options": {
+            "enum_titles": ["Show", "Hide"],
+            "infoText": "Key name: networkInformation.showVPNIP"
+          }
+        },
+        "showPublicIP": {
+          "title": "Show Public IP",
+          "description": "Display public IP address",
+          "type": "boolean",
+          "default": true,
+          "options": {
+            "enum_titles": ["Show", "Hide"],
+            "infoText": "Key name: networkInformation.showPublicIP"
+          }
+        },
+        "showSubnetMask": {
+          "title": "Show Subnet Mask",
+          "description": "Display subnet mask information",
+          "type": "boolean",
+          "default": true,
+          "options": {
+            "enum_titles": ["Show", "Hide"],
+            "infoText": "Key name: networkInformation.showSubnetMask"
+          }
+        },
+        "showRouter": {
+          "title": "Show Router",
+          "description": "Display router information",
+          "type": "boolean",
+          "default": true,
+          "options": {
+            "enum_titles": ["Show", "Hide"],
+            "infoText": "Key name: networkInformation.showRouter"
+          }
+        },
+        "showDNSServer": {
+          "title": "Show DNS Server",
+          "description": "Display DNS server information",
+          "type": "boolean",
+          "default": true,
+          "options": {
+            "enum_titles": ["Show", "Hide"],
+            "infoText": "Key name: networkInformation.showDNSServer"
+          }
+        },
+        "showMACAddress": {
+          "title": "Show MAC Address",
+          "description": "Display hardware MAC address of the active physical interface",
+          "type": "boolean",
+          "default": true,
+          "options": {
+            "enum_titles": ["Show", "Hide"],
+            "infoText": "Key name: networkInformation.showMACAddress"
+          }
+        }
+      }
+    }
+  }
+}

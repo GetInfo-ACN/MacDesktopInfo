@@ -1,0 +1,33 @@
+#!/bin/zsh
+#
+#  postinstall
+#  MacDesktopInfo
+#
+#  Created by Hüseyin Usta
+#  Copyright © 2026 GetInfo. Licensed under MIT License.
+#
+#  Loads the LaunchAgent into the active user session (no logout/login needed)
+#
+
+LABEL="com.GetInfo.MacDesktopInfo"
+PLIST="/Library/LaunchAgents/${LABEL}.plist"
+
+# Boot volume only
+[[ "$3" != "/" ]] && exit 0
+
+chown root:wheel "$PLIST"
+chmod 644 "$PLIST"
+
+# Remove the 1.0 bare binary (replaced by the app bundle)
+rm -f "/Library/Application Support/MacDesktopInfo/MacDesktopInfo"
+
+# At login window: the agent starts on first login
+currentUser=$(stat -f %Su /dev/console)
+[[ -z "$currentUser" || "$currentUser" == "root" || "$currentUser" == "loginwindow" ]] && exit 0
+uid=$(id -u "$currentUser")
+
+# Upgrade: stop the old instance, then load
+launchctl bootout "gui/$uid/$LABEL" 2>/dev/null
+launchctl bootstrap "gui/$uid" "$PLIST"
+
+exit 0
