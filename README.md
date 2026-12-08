@@ -165,6 +165,8 @@ Recommended order: the configuration profile and the Managed Login Items profile
 > [!TIP]
 > When you update the schema on an existing profile, Jamf Pro keeps values for keys that are no longer in the schema and lists them at the bottom of the form. Remove them, or recreate the payload, to keep the profile clean.
 
+![Application & Custom Settings](https://github.com/GetInfo-ACN/MacDesktopInfo/blob/main/Screenshots/Application_Custom_Settings.png)
+
 ### 3. Configuration profile: plist (alternative) 📝
 
 If you prefer a plist over the form:
@@ -180,6 +182,8 @@ All available keys are listed in the **Configuration Reference** section above.
 ### 4. Managed Login Items profile 🔐
 
 Approves the agent's background item, suppresses the "Background Items Added" notification and prevents users from turning the agent off in Login Items & Extensions.
+
+![Managed Login Items](https://github.com/GetInfo-ACN/MacDesktopInfo/blob/main/Screenshots/Managed_Login_Items.png)
 
 **With the Jamf Pro payload:**
 
@@ -206,6 +210,8 @@ Managed Login Items profiles are meant to be delivered by MDM. On Macs that are 
 4. On the **Scope** tab, select the target computers or group and click **Save**.
 
 No extra script or command is needed. The embedded postinstall script starts the agent in the current user session right away; the window appears as soon as the configuration profile reaches the Mac.
+
+![Policies Package Installer](https://github.com/GetInfo-ACN/MacDesktopInfo/blob/main/Screenshots/Policies_Package_Installer.png)
 
 ## **Uninstall 🗑️**
 
