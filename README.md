@@ -8,6 +8,8 @@ A BGInfo-style desktop information overlay for managed Macs.
 
 Mac Desktop Info shows user, computer and network details on the desktop, so help desk staff and users can read them at a glance. What is shown and how it looks is controlled entirely by a managed configuration profile. There are no user-facing settings.
 
+![Demo](https://github.com/GetInfo-ACN/MacDesktopInfo/blob/main/Screenshots/demo.gif)
+
 ## **Flexible Configuration 🎛️**
 
 No scripts to write and no files to edit. Decide what is shown, where and how from a ready-made form (Custom Schema) in Jamf Pro, in a few clicks:
@@ -28,6 +30,8 @@ Example setups:
 - **Remote workers:** Private IP, VPN IP and Public IP in the Network category; the VPN IP row appears only while a VPN is connected.
 
 When you change the profile, the window updates within about 2 seconds; users don't need to do anything.
+
+![Appearance](https://github.com/GetInfo-ACN/MacDesktopInfo/blob/main/Screenshots/Appearance.png)
 
 ## **Features ✨**
 
