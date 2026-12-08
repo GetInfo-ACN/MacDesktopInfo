@@ -2,6 +2,8 @@
 
 ![Release](https://img.shields.io/badge/Release-v1.0-green)  ![macOS](https://img.shields.io/badge/macOS-14%2B-red)  ![Apple Silicon](https://img.shields.io/badge/Apple%20Silicon-only-lightgrey)  ![Xcode](https://img.shields.io/badge/Xcode-27.0-blue)  ![Swift](https://img.shields.io/badge/Swift-5-orange)  ![License](https://img.shields.io/badge/License-MIT-yellow)
 
+![App Banner](https://github.com/GetInfo-ACN/MacDesktopInfo/blob/main/Screenshots/App_Banner.png)
+
 A BGInfo-style desktop information overlay for managed Macs.
 
 Mac Desktop Info shows user, computer and network details on the desktop, so help desk staff and users can read them at a glance. What is shown and how it looks is controlled entirely by a managed configuration profile. There are no user-facing settings.
